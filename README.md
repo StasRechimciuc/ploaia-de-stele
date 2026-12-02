@@ -17,6 +17,10 @@ python main.py
 - ENTER: start / joc nou
 - ESC: ieșire
 
+## Demo
+
+[Demo_Ploaia_de_stele.mp4](Demo_Ploaia_de_stele.mp4), un minut de joc
+
 ## Darea de seamă
 
 [Darea_de_seama_LI_Ploaia_de_stele.pdf](Darea_de_seama_LI_Ploaia_de_stele.pdf)
